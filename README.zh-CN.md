@@ -68,7 +68,7 @@ dotnet run --project tests/AutoPowerMode.WindowsUi.Tests/AutoPowerMode.WindowsUi
 
 ## 开源协议与参与贡献
 
-AutoPowerMode 是采用 [MIT 许可证](LICENSE) 发布的开源软件。欢迎提交
+AutoPowerMode 是按 [MITNC-1.0 许可证](LICENSE) 发布的源代码可用软件。欢迎提交
 问题反馈和聚焦明确的 Pull Request；开发环境与验证流程请参阅
 [CONTRIBUTING.md](CONTRIBUTING.md)。安全漏洞请按照 [SECURITY.md](SECURITY.md)
 中的方式私下报告，不要直接创建公开 issue。
