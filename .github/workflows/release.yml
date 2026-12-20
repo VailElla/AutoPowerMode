@@ -56,6 +56,10 @@ jobs:
           New-Item -ItemType Directory -Force -Path dist | Out-Null
           New-Item -ItemType Directory -Force -Path "dist\$env:PACKAGE_DIR" | Out-Null
           Copy-Item -Path publish\* -Destination "dist\$env:PACKAGE_DIR" -Recurse -Force
+          Copy-Item -Path LICENSE -Destination "dist\$env:PACKAGE_DIR\LICENSE" -Force
+          if (-not (Test-Path "dist\$env:PACKAGE_DIR\LICENSE")) {
+            throw "LICENSE is required in the release package."
+          }
           Compress-Archive -Path "dist\$env:PACKAGE_DIR" -DestinationPath "dist\$env:ASSET_NAME" -Force
 
           if (-not (Test-Path CHANGELOG.md)) {
