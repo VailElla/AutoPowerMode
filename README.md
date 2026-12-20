@@ -68,7 +68,7 @@ The logic tests cover configuration migration, independently configurable dual-r
 
 ## License and contributing
 
-AutoPowerMode is open source software released under the [MIT License](LICENSE).
+AutoPowerMode is source-available software released under the [MITNC-1.0 License](LICENSE).
 Contributions, bug reports, and focused pull requests are welcome. See
 [CONTRIBUTING.md](CONTRIBUTING.md) for the development and validation workflow.
 For security vulnerabilities, follow [SECURITY.md](SECURITY.md) instead of
