@@ -1,4 +1,6 @@
-[English](README.md) | [简体中文](README.zh-CN.md)
+<p align="center">
+  <strong>English</strong> &nbsp;·&nbsp; <a href="./README.zh-CN.md">简体中文</a> &nbsp;·&nbsp; <a href="./README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="./README.ko.md">한국어</a>
+</p>
 
 # AutoPowerMode
 
